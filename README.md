@@ -3,9 +3,13 @@
 > **Warning: followers run by their own mod.** Some followers use a follower system of their own
 > instead of the game's or NFF's (reported with Remiel). In this version, when such a follower comes
 > back to you from the cage, the mod hires them through the game's follower system, or NFF when it is
-> installed, and that can break them. Until a fix is released, dismiss them their own mod's way
-> before you go to the auction, and before you sleep if Entry: Abducted in Sleep is installed.
-> Followers who are not with you are never caught.
+> installed, and that can break them. Until a fix is released, keep them out of the auction:
+>
+> - **Selling or bidding for your followers:** when the receptionist asks who takes the drink, choose
+>   only others, not them. Followers you do not choose are left alone.
+> - **Any other way in** (drinking yourself, or an entry such as Abducted in Sleep): only followers
+>   within about 60 meters of you are caught. Before that, have them wait farther away, or dismiss
+>   them, their own mod's way.
 
 A secret slave auction in a stone basement near Riften. Get sold on its stage, or sit among the
 buyers and bid on whoever is in the cage: your own followers, or anyone another mod brings in.
