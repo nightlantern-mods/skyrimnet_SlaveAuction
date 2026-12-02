@@ -7,9 +7,10 @@
 >
 > - **Selling or bidding for your followers:** when the receptionist asks who takes the drink, choose
 >   only others, not them. Followers you do not choose are left alone.
-> - **Any other way in** (drinking yourself, or an entry such as Abducted in Sleep): only followers
->   within about 60 meters of you are caught. Before that, have them wait farther away, or dismiss
->   them, their own mod's way.
+> - **Do not use the ways in that take every follower near you:** do not drink what the receptionist
+>   offers yourself, and leave Entry: Defeated in Battle and Entry: Abducted in Sleep unticked in the
+>   installer. If Abducted in Sleep is already installed, switch off "Followers taken in your sleep"
+>   on its MCM page, Slave Auction: Abduction.
 
 A secret slave auction in a stone basement near Riften. Get sold on its stage, or sit among the
 buyers and bid on whoever is in the cage: your own followers, or anyone another mod brings in.
